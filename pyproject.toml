@@ -3,7 +3,7 @@ requires = ["setuptools>=64"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "open-pit-snap"
+name = "open-pit-mining"
 version = "0.1.0"
 description = "Notebook-faithful SNAP/SAFE open-pit activity pipeline (CLI)"
 readme = "README.md"
@@ -35,7 +35,7 @@ nisar = [
 ]
 
 [project.scripts]
-open-pit-snap = "open_pit_snap.cli:main"
+open-pit-mining = "open_pit_mining.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["open_pit_snap*"]
+include = ["open_pit_mining*"]

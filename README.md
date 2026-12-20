@@ -1,14 +1,14 @@
-# open-pit-snap
+# open-pit-mining
 
 ## Run
 
 ```powershell
-open-pit-snap init --root C:\SAR_MINING\my_mine `
+open-pit-mining init --root C:\SAR_MINING\my_mine `
   --mine C:\path\to\mine.geojson `
   --start 2024-03-01 --end 2024-05-10 `
   --reference-center LON LAT `
   --voivodeship mazowieckie
-open-pit-snap pipeline --root C:\SAR_MINING\my_mine
+open-pit-mining pipeline --root C:\SAR_MINING\my_mine
 ```
 
 `init --sensor auto` (default) picks NISAR vs S1 from the period.
@@ -20,7 +20,7 @@ open-pit-snap pipeline --root C:\SAR_MINING\my_mine
 - Earthdata token (`token_asf`) and Earth Engine project id (`gee_project`)
 
 ```bash
-cd c:\space_technologies\Kopalnie\open-pit-snap
+cd c:\open_pit_mining\open-pit-mining
 python -m pip install -e .
 # NISAR path also needs:
 python -m pip install -e ".[nisar]"
